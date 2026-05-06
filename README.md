@@ -13,7 +13,7 @@ Tot es controla a través d'un menú interactiu per la consola sèrie.
 
 ## ⚙️ Connexions SPI
 
-Configura els pins SPI de la següent manera per al mòdul MFRC522:
+Configura els pins SPI de la següent manera per al mòdul MFRC522: 
 
 | Senyal MFRC522 | Pin ESP32 |
 |----------------|-----------|
